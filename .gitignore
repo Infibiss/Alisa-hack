@@ -1,0 +1,16 @@
+.next/
+node_modules/
+dist/
+coverage/
+.env
+.env.local
+.env.*.local
+alisa-revise.sqlite
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite-journal
+*.tsbuildinfo
+.DS_Store
+.worktrees/
+.idea/
